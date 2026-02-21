@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.agent/
+
+# OS generated files
+.DS_Store
+Thumbs.db
